@@ -1,0 +1,3 @@
+1001 Milk Food 4500.00 10
+1002 Bread Food 2500.00 3
+1003 Soap Hygiene 3800.00 7

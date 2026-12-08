@@ -1,0 +1,2 @@
+Flowgorithm дээр цэсийн схем: Start -> count=0 -> цэс хэвлэх -> choice унших -> switch(choice) -> үйлдэл гүйцэтгэх -> choice != 0 үед цэс рүү буцах -> 0 үед файл хадгалах -> End.
+Гол алгоритм: bubble sort эсвэл totalQuantity рекурсив функцийг тусад нь зур.
